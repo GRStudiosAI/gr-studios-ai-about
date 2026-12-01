@@ -1,0 +1,193 @@
+name: Synchronize Wiki and Deploy Website
+
+on:
+  gollum:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Synchronize Wiki and Build Website
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Main Repository
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Download Latest GitHub Wiki
+        run: |
+          git clone --depth 1 \
+            https://github.com/GRStudiosAI/gr-studios-ai-about.wiki.git \
+            "$RUNNER_TEMP/wiki-source"
+
+      - name: Prepare Website
+        run: |
+          mkdir -p _site
+
+          rsync -a \
+            --exclude='.git' \
+            --exclude='.github' \
+            --exclude='wiki' \
+            --exclude='_site' \
+            --exclude='node_modules' \
+            ./ _site/
+
+          mkdir -p _site/wiki-content
+
+          rsync -a \
+            --exclude='.git' \
+            "$RUNNER_TEMP/wiki-source/" \
+            _site/wiki-content/
+
+          touch _site/.nojekyll
+
+      - name: Generate Wiki Document Index
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("_site/wiki-content")
+
+          pages = [
+              {
+                  "title": path.stem.replace("-", " "),
+                  "file": path.relative_to(root).as_posix()
+              }
+              for path in sorted(root.rglob("*.md"))
+              if not path.name.startswith("_")
+          ]
+
+          (root / "index.json").write_text(
+              json.dumps(pages, indent=2),
+              encoding="utf-8"
+          )
+
+          print(f"Synchronized {len(pages)} Wiki documents.")
+          PY
+
+      - name: Compile Wiki Markdown
+        run: |
+          python3 -m pip install markdown bleach
+          python3 - <<'PY'
+          from pathlib import Path
+          from urllib.parse import quote, unquote
+          import re
+          import markdown
+          import bleach
+
+          root = Path("_site/wiki-content")
+          pages = list(root.rglob("*.md"))
+          names = {p.stem: p.relative_to(root).as_posix()
+                   for p in pages}
+
+          def wiki_link(match):
+              parts = match.group(1).split("|", 1)
+              label = parts[0]
+              target = parts[-1].replace(" ", "-")
+              file = names.get(target)
+
+              if not file:
+                  return label
+
+              return f"[{label}](#page={quote(file)})"
+
+          def local_link(match):
+              label, target = match.groups()
+              target = unquote(target)
+              key = Path(target).stem.replace(" ", "-")
+
+              if "://" not in target and key in names:
+                  return f"[{label}](#page={quote(names[key])})"
+
+              return match.group(0)
+
+          for page in pages:
+              source = page.read_text(encoding="utf-8-sig")
+
+              source = re.sub(
+                  r"\[\[([^\]]+)\]\]",
+                  wiki_link,
+                  source
+              )
+
+              source = re.sub(
+                  r"(?<!!)\[([^\]]+)\]\(([^)\s]+)\)",
+                  local_link,
+                  source
+              )
+
+              html = markdown.markdown(
+                  source,
+                  extensions=["extra", "sane_lists"]
+              )
+
+              html = bleach.clean(
+                  html,
+                  tags=[
+                      "h1", "h2", "h3", "h4", "h5", "h6",
+                      "p", "a", "strong", "em", "ul", "ol",
+                      "li", "blockquote", "pre", "code",
+                      "hr", "br", "table", "thead", "tbody",
+                      "tr", "th", "td", "img", "div", "span",
+                      "dl", "dt", "dd", "sup", "sub"
+                  ],
+                  attributes={
+                      "a": ["href", "title"],
+                      "img": ["src", "alt", "title"],
+                      "*": ["id", "class"]
+                  },
+                  protocols=["http", "https", "mailto"],
+                  strip=True
+              )
+
+              page.with_suffix(".html").write_text(
+                  html,
+                  encoding="utf-8"
+              )
+
+          print(f"Compiled {len(pages)} Wiki documents.")
+          PY
+
+      - name: Verify Website
+        run: |
+          test -f _site/index.html
+          test -f _site/wiki-content/index.json
+          test -f _site/wiki-content/Home.md
+          test -f _site/wiki-content/Home.html
+          test -f _site/wiki.html
+
+      - name: Upload Website Artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: Deploy Documents Website
+    needs: build
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

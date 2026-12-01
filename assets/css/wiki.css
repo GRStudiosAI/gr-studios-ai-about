@@ -1,0 +1,129 @@
+.wiki-layout {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 24px;
+    margin: 30px 0;
+}
+
+.wiki-sidebar {
+    border: 1px solid rgba(128,128,128,.3);
+    border-radius: 12px;
+    padding: 18px;
+}
+
+#wiki-search {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #777;
+    border-radius: 6px;
+    background: transparent;
+    color: inherit;
+}
+
+#wiki-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 75vh;
+    overflow-y: auto;
+}
+
+#wiki-navigation a {
+    padding: 8px;
+    overflow-wrap: anywhere;
+}
+
+#wiki-navigation a[aria-current="page"] {
+    font-weight: bold;
+    border-left: 3px solid #22d3ee;
+}
+
+.wiki-reader {
+    min-width: 0;
+}
+
+.wiki-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+#wiki-document {
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+#wiki-document img {
+    max-width: 100%;
+    height: auto;
+}
+
+#wiki-document pre {
+    overflow-x: auto;
+    padding: 16px;
+}
+
+#wiki-document table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+}
+
+#wiki-document td,
+#wiki-document th {
+    border: 1px solid #888;
+    padding: 8px;
+}
+
+@media (max-width: 800px) {
+    .wiki-layout {
+        grid-template-columns: 1fr;
+    }
+
+    #wiki-navigation {
+        max-height: 300px;
+    }
+}
+
+@media print {
+    .site-header,
+    .site-footer,
+    .hero,
+    .wiki-sidebar,
+    .wiki-toolbar,
+    .skip {
+        display: none !important;
+    }
+
+    .wiki-layout {
+        display: block;
+    }
+
+    .site-main {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    body,
+    #wiki-document {
+        background: white !important;
+        color: black !important;
+    }
+
+    #wiki-document * {
+        color: black !important;
+        background: transparent !important;
+        text-shadow: none !important;
+        box-shadow: none !important;
+    }
+
+    #wiki-document img {
+        break-inside: avoid;
+    }
+}
