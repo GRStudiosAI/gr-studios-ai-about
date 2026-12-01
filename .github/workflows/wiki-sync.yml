@@ -84,12 +84,12 @@ jobs:
 
       - name: Compile Wiki Markdown
         run: |
-          python3 -m pip install markdown bleach
+          python3 -m pip install cmarkgfm bleach
           python3 - <<'PY'
           from pathlib import Path
           from urllib.parse import quote, unquote
           import re
-          import markdown
+          from cmarkgfm import github_flavored_markdown_to_html
           import bleach
 
           root = Path("_site/wiki-content")
@@ -106,7 +106,7 @@ jobs:
               if not file:
                   return label
 
-              return f"[{label}](#page={quote(file)})"
+              return f"[{label}](#page={quote(file.removesuffix('.md'))})"
 
           def local_link(match):
               label, target = match.groups()
@@ -114,7 +114,7 @@ jobs:
               key = Path(target).stem.replace(" ", "-")
 
               if "://" not in target and key in names:
-                  return f"[{label}](#page={quote(names[key])})"
+                  return f"[{label}](#page={quote(names[key].removesuffix('.md'))})"
 
               return match.group(0)
 
@@ -133,10 +133,7 @@ jobs:
                   source
               )
 
-              html = markdown.markdown(
-                  source,
-                  extensions=["extra", "sane_lists"]
-              )
+              html = github_flavored_markdown_to_html(source)
 
               html = bleach.clean(
                   html,
@@ -146,11 +143,15 @@ jobs:
                       "li", "blockquote", "pre", "code",
                       "hr", "br", "table", "thead", "tbody",
                       "tr", "th", "td", "img", "div", "span",
-                      "dl", "dt", "dd", "sup", "sub"
+                      "dl", "dt", "dd", "sup", "sub", "del", "s", "input", "details", "summary", "kbd"
                   ],
                   attributes={
                       "a": ["href", "title"],
                       "img": ["src", "alt", "title"],
+                      "input": ["type", "checked", "disabled"],
+                      "ol": ["start"],
+                      "th": ["align"],
+                      "td": ["align"],
                       "*": ["id", "class"]
                   },
                   protocols=["http", "https", "mailto"],
@@ -164,6 +165,14 @@ jobs:
 
           print(f"Compiled {len(pages)} Wiki documents.")
           PY
+
+      - name: Install GitHub Markdown Styles
+        run: |
+          mkdir -p _site/assets/css
+          curl --fail --silent --show-error --location \
+            https://cdn.jsdelivr.net/npm/github-markdown-css@5.8.1/github-markdown-dark.css \
+            --output _site/assets/css/github-markdown.css
+          test -s _site/assets/css/github-markdown.css
 
       - name: Verify Website
         run: |
