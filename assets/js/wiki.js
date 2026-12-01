@@ -119,6 +119,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         }
 
         pages = await response.json();
+        document.getElementById("wiki-page-count").textContent = pages.length;
 
         pages.sort((a, b) => {
             if (a.file === b.file) return 0;
