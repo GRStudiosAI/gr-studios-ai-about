@@ -4,7 +4,7 @@
 
 **Where Imagination Meets Intelligence.**
 
-[![Official Website](https://img.shields.io/badge/Website-Official-purple)](https://grstudiosai.github.io/gr-studios-ai-about/)
+[![Official Website](https://img.shields.io/badge/Website-Official-purple)](https://about.grstudios.shop/)
 [![GitHub Organization](https://img.shields.io/badge/GitHub-GRStudiosAI-black)](https://github.com/GRStudiosAI)
 [![Discussions](https://img.shields.io/badge/Community-Discussions-blue)](https://github.com/GRStudiosAI/gr-studios-ai-about/discussions)
 [![License](https://img.shields.io/badge/License-Proprietary-red)](LICENSE)
@@ -106,7 +106,7 @@ The website serves as the central corporate information platform for:
 - Support and announcements
 
 **Official Website:**  
-https://grstudiosai.github.io/gr-studios-ai-about/
+https://about.grstudios.shop/
 
 **Official GitHub Organization:**  
 https://github.com/GRStudiosAI

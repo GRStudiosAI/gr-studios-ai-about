@@ -805,7 +805,7 @@ Suspected trademark infringement, corporate impersonation, counterfeit distribut
 
 Official corporate website:
 
-https://grstudiosai.github.io/gr-studios-ai-about/
+https://about.grstudios.shop/
 
 Official GitHub organization:
 
@@ -1071,17 +1071,17 @@ Applicable laws, valid licenses, contractual agreements, and legitimate third-pa
 | [SECURITY.md](SECURITY.md) | Security and vulnerability reporting |
 | [SUPPORT.md](SUPPORT.md) | Corporate support procedures |
 | [DISCUSSIONS.md](DISCUSSIONS.md) | Community discussion requirements |
-| [Trademark Policy](https://grstudiosai.github.io/gr-studios-ai-about/trademarks) | Public corporate trademark information |
-| [Copyright Policy](https://grstudiosai.github.io/gr-studios-ai-about/copyright) | Public copyright information |
-| [Terms of Service](https://grstudiosai.github.io/gr-studios-ai-about/terms-of-service) | Applicable website and service terms |
-| [Acceptable Use Policy](https://grstudiosai.github.io/gr-studios-ai-about/acceptable-use) | Acceptable technology usage |
-| [Legal Information](https://grstudiosai.github.io/gr-studios-ai-about/legal) | Corporate legal documentation |
+| [Trademark Policy](https://about.grstudios.shop/trademarks) | Public corporate trademark information |
+| [Copyright Policy](https://about.grstudios.shop/copyright) | Public copyright information |
+| [Terms of Service](https://about.grstudios.shop/terms-of-service) | Applicable website and service terms |
+| [Acceptable Use Policy](https://about.grstudios.shop/acceptable-use) | Acceptable technology usage |
+| [Legal Information](https://about.grstudios.shop/legal) | Corporate legal documentation |
 
 ## 55. Official Corporate Resources
 
 ### Official Corporate Website
 
-https://grstudiosai.github.io/gr-studios-ai-about/
+https://about.grstudios.shop/
 
 ### Official GitHub Organization
 
@@ -1097,19 +1097,19 @@ https://github.com/GRStudiosAI/gr-studios-ai-about/discussions
 
 ### Official Trademark Information
 
-https://grstudiosai.github.io/gr-studios-ai-about/trademarks
+https://about.grstudios.shop/trademarks
 
 ### Official Copyright Information
 
-https://grstudiosai.github.io/gr-studios-ai-about/copyright
+https://about.grstudios.shop/copyright
 
 ### Official Contact Information
 
-https://grstudiosai.github.io/gr-studios-ai-about/contact
+https://about.grstudios.shop/contact
 
 ### Official Legal Information
 
-https://grstudiosai.github.io/gr-studios-ai-about/legal
+https://about.grstudios.shop/legal
 
 ## 56. Policy Administration and Amendments
 

@@ -490,7 +490,7 @@ For GitHub-related misconduct, participants may use:
 
 Official corporate website:
 
-https://grstudiosai.github.io/gr-studios-ai-about/
+https://about.grstudios.shop/
 
 Official GitHub organization:
 
@@ -711,10 +711,10 @@ Participants should review the following official repository documents and corpo
 | [SECURITY.md](SECURITY.md) | Security and vulnerability reporting |
 | [SUPPORT.md](SUPPORT.md) | Technical support procedures |
 | [DISCUSSIONS.md](DISCUSSIONS.md) | Community discussion requirements |
-| [Terms of Service](https://grstudiosai.github.io/gr-studios-ai-about/terms-of-service) | Applicable website and service terms |
-| [Privacy Policy](https://grstudiosai.github.io/gr-studios-ai-about/privacy-policy) | Personal information and privacy |
-| [Acceptable Use Policy](https://grstudiosai.github.io/gr-studios-ai-about/acceptable-use) | Acceptable technology and platform use |
-| [Legal Information](https://grstudiosai.github.io/gr-studios-ai-about/legal) | Corporate legal documentation |
+| [Terms of Service](https://about.grstudios.shop/terms-of-service) | Applicable website and service terms |
+| [Privacy Policy](https://about.grstudios.shop/privacy-policy) | Personal information and privacy |
+| [Acceptable Use Policy](https://about.grstudios.shop/acceptable-use) | Acceptable technology and platform use |
+| [Legal Information](https://about.grstudios.shop/legal) | Corporate legal documentation |
 
 ## 32. Policy Administration and Amendments
 
@@ -740,7 +740,7 @@ Updated policies may be published through official repositories, corporate websi
 
 **Official Corporate Website**
 
-https://grstudiosai.github.io/gr-studios-ai-about/
+https://about.grstudios.shop/
 
 **Official GitHub Organization**
 

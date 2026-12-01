@@ -96,7 +96,7 @@ If private vulnerability reporting is unavailable, use a verified private securi
 
 Official corporate website:
 
-https://grstudiosai.github.io/gr-studios-ai-about/
+https://about.grstudios.shop/
 
 Official GitHub organization:
 
@@ -561,10 +561,10 @@ Applicable statutory rights and separately agreed contractual obligations remain
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Repository contribution requirements |
 | [SUPPORT.md](SUPPORT.md) | Official support procedures |
 | [DISCUSSIONS.md](DISCUSSIONS.md) | Community discussion guidelines |
-| [Privacy Policy](https://grstudiosai.github.io/gr-studios-ai-about/privacy-policy) | Personal information and privacy |
-| [Terms of Service](https://grstudiosai.github.io/gr-studios-ai-about/terms-of-service) | Website and service terms |
-| [Acceptable Use Policy](https://grstudiosai.github.io/gr-studios-ai-about/acceptable-use) | Acceptable use requirements |
-| [Legal Information](https://grstudiosai.github.io/gr-studios-ai-about/legal) | Corporate legal documentation |
+| [Privacy Policy](https://about.grstudios.shop/privacy-policy) | Personal information and privacy |
+| [Terms of Service](https://about.grstudios.shop/terms-of-service) | Website and service terms |
+| [Acceptable Use Policy](https://about.grstudios.shop/acceptable-use) | Acceptable use requirements |
+| [Legal Information](https://about.grstudios.shop/legal) | Corporate legal documentation |
 
 ## 28. Policy Administration
 
@@ -578,7 +578,7 @@ Product-specific security policies and contractual security requirements may sup
 
 **Official Corporate Website**
 
-https://grstudiosai.github.io/gr-studios-ai-about/
+https://about.grstudios.shop/
 
 **Official GitHub Organization**
 

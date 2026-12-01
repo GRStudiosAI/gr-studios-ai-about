@@ -988,16 +988,16 @@ Contributors should review the following documents before participating in compa
 | [SUPPORT.md](SUPPORT.md) | Technical support procedures |
 | [DISCUSSIONS.md](DISCUSSIONS.md) | Community discussion requirements |
 | [CHANGELOG.md](CHANGELOG.md) | Website changes and release history |
-| [Privacy Policy](https://grstudiosai.github.io/gr-studios-ai-about/privacy-policy) | Privacy and personal information |
-| [Terms of Service](https://grstudiosai.github.io/gr-studios-ai-about/terms-of-service) | Applicable website and service terms |
-| [Acceptable Use Policy](https://grstudiosai.github.io/gr-studios-ai-about/acceptable-use) | Acceptable technology usage |
-| [Legal Information](https://grstudiosai.github.io/gr-studios-ai-about/legal) | Corporate legal documentation |
+| [Privacy Policy](https://about.grstudios.shop/privacy-policy) | Privacy and personal information |
+| [Terms of Service](https://about.grstudios.shop/terms-of-service) | Applicable website and service terms |
+| [Acceptable Use Policy](https://about.grstudios.shop/acceptable-use) | Acceptable technology usage |
+| [Legal Information](https://about.grstudios.shop/legal) | Corporate legal documentation |
 
 ## 41. Official Development Resources
 
 **Official Corporate Website**
 
-https://grstudiosai.github.io/gr-studios-ai-about/
+https://about.grstudios.shop/
 
 **Official GitHub Organization**
 

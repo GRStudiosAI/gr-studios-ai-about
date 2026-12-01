@@ -1264,20 +1264,20 @@ Users, customers, contributors, and maintainers should review the following docu
 | [SECURITY.md](SECURITY.md) | Security and vulnerability reporting |
 | [DISCUSSIONS.md](DISCUSSIONS.md) | Community discussion requirements |
 | [CHANGELOG.md](CHANGELOG.md) | Website updates and release history |
-| [Privacy Policy](https://grstudiosai.github.io/gr-studios-ai-about/privacy-policy) | Personal information and privacy |
-| [Terms of Service](https://grstudiosai.github.io/gr-studios-ai-about/terms-of-service) | Applicable website and service terms |
-| [Payment Policy](https://grstudiosai.github.io/gr-studios-ai-about/payment-policy) | Payment requirements |
-| [Refund Policy](https://grstudiosai.github.io/gr-studios-ai-about/refund-policy) | Refund and cancellation information |
-| [Service Agreement](https://grstudiosai.github.io/gr-studios-ai-about/service-agreement) | Professional service arrangements |
-| [Acceptable Use Policy](https://grstudiosai.github.io/gr-studios-ai-about/acceptable-use) | Acceptable technology usage |
-| [Accessibility Statement](https://grstudiosai.github.io/gr-studios-ai-about/accessibility) | Accessibility information |
-| [Legal Information](https://grstudiosai.github.io/gr-studios-ai-about/legal) | Corporate legal documentation |
+| [Privacy Policy](https://about.grstudios.shop/privacy-policy) | Personal information and privacy |
+| [Terms of Service](https://about.grstudios.shop/terms-of-service) | Applicable website and service terms |
+| [Payment Policy](https://about.grstudios.shop/payment-policy) | Payment requirements |
+| [Refund Policy](https://about.grstudios.shop/refund-policy) | Refund and cancellation information |
+| [Service Agreement](https://about.grstudios.shop/service-agreement) | Professional service arrangements |
+| [Acceptable Use Policy](https://about.grstudios.shop/acceptable-use) | Acceptable technology usage |
+| [Accessibility Statement](https://about.grstudios.shop/accessibility) | Accessibility information |
+| [Legal Information](https://about.grstudios.shop/legal) | Corporate legal documentation |
 
 ## 59. Official Support Resources
 
 ### Official Corporate Website
 
-https://grstudiosai.github.io/gr-studios-ai-about/
+https://about.grstudios.shop/
 
 ### Official GitHub Organization
 
@@ -1301,23 +1301,23 @@ https://github.com/GRStudiosAI/gr-studios-ai-about/security
 
 ### Professional Development Services
 
-https://grstudiosai.github.io/gr-studios-ai-about/services
+https://about.grstudios.shop/services
 
 ### Project Hiring Information
 
-https://grstudiosai.github.io/gr-studios-ai-about/hire
+https://about.grstudios.shop/hire
 
 ### Maintenance Services
 
-https://grstudiosai.github.io/gr-studios-ai-about/maintenance
+https://about.grstudios.shop/maintenance
 
 ### Payment Information
 
-https://grstudiosai.github.io/gr-studios-ai-about/payments
+https://about.grstudios.shop/payments
 
 ### Official Contact Information
 
-https://grstudiosai.github.io/gr-studios-ai-about/contact
+https://about.grstudios.shop/contact
 
 ## 60. Policy Administration and Amendments
 
