@@ -34,3 +34,25 @@ body > .site-footer { flex: 0 0 auto; margin-top: auto; width: 100%; position: s
         height: 40px;
     }
 }
+/* Disabled GitHub Organization */
+
+.github-unavailable {
+    color: #9b94a8;
+    opacity: .75;
+    cursor: not-allowed;
+    text-decoration: none;
+}
+
+.unavailable-button,
+.unavailable-button:disabled,
+.unavailable-button:disabled:hover {
+    background: #302b3b;
+    color: #9b94a8;
+    border: 1px solid #4b4359;
+    cursor: not-allowed;
+    opacity: .75;
+}
+
+.contact-layout > article:last-child {
+    grid-column: 1 / -1;
+}
